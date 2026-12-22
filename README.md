@@ -40,6 +40,16 @@ I am in my third year of a Bachelor of Computer Science, specialising in Artific
 <tr><td><a href="https://github.com/esammostafa9-cloud/wate-classification-">EcoClean Waste Classifier</a></td><td>Sorts waste photos into organic and recyclable with VGG16 transfer learning and fine-tuning, at 83% test accuracy.</td><td>Python, TensorFlow, Keras</td></tr>
 </table>
 
+## Hackathons
+
+<table>
+<tr><th width="18%"><img src="assets/table/th-project.svg" width="100%" height="32" alt="Project"></th><th width="62%"><img src="assets/table/th-what-it-is.svg" width="100%" height="32" alt="What it is"></th><th width="20%"><img src="assets/table/th-stack.svg" width="100%" height="32" alt="Stack"></th></tr>
+<tr><td><a href="https://github.com/6rzan/larp-factory">Larp Factory</a> <i>(team of 3)</i><br><sub><a href="https://youtu.be/dpCslY6mDQI">Film</a></sub></td><td><b>Dark Factory hackathon, Exposure track · Dec 2026.</b> Three AI agents that build software from one human message per stage: an Architect plans and reviews, a Builder codes, and an Examiner tests and rejects. The final version passes the sample checks of all four stages. I contributed to the early design and ran the first end-to-end tests of the setup.</td><td>TypeScript, Claude Code, Codex, BAND, Docker</td></tr>
+<tr><td><b>Campaign Budget Agent</b> <i>(private)</i><br><sub><a href="https://github.com/interviewstreet/hackerrank-orchestrate-december26">Challenge brief</a></sub></td><td><b>HackerRank Orchestrate · Dec 2026.</b> LLM agent that decides which ads to fund, where and for how much, using only the evidence available on the decision date. The model reasons, while Python computes every metric and rejects any plan that breaks a rule. All 500 submitted rows pass the rule checks, and 36 of 37 sample allocations match the worked plans exactly.</td><td>Python, Gemma, Gemini, Pydantic, SQLite, OpenCV</td></tr>
+<tr><td><a href="https://github.com/esammostafa9-cloud/trident-event-planner">Trident</a> <i>(solo)</i></td><td><b>PromptWars x Syntax Squad · Dec 2026.</b> Three AI agents plan an event and check each other's work. One assigns the steps, one builds the schedule, budget and checklist, and one sends mistakes back using seven code checks and an AI risk review. Built in a single four-hour session.</td><td>TypeScript, Next.js, Groq, Zod, Tailwind CSS</td></tr>
+<tr><td><a href="https://github.com/6rzan/StaleGuard">StaleGuard</a> <i>(team lead, team of 4)</i><br><sub><a href="https://youtu.be/an9OuJ4WdCw">Demo video</a></sub></td><td><b>Global AI Hackathon 2026, Tavily and Bifrost problem statement · Nov 2026.</b> Finds the time-sensitive claims in an LLM answer, checks each one against the live web, and marks it current, outdated or unverified, with dated sources and a corrected answer.</td><td>Python, FastAPI, Tavily, Bifrost, Groq, Docker</td></tr>
+</table>
+
 ## Experience, Leadership & Education
 
 ### Experience
@@ -53,7 +63,7 @@ Architected the agent-based backend: a LangGraph workflow that discovers public 
 Led a four-person team through AI hackathons, from idea to working submission:
 
 - [The Council](https://github.com/6rzan/The-Council) *(co-led)*: Google and Kaggle AI Agents Intensive capstone.
-- [StaleGuard](https://github.com/esammostafa9-cloud/StaleGuard): HackCulture and Tavily hackathon.
+- [StaleGuard](https://github.com/6rzan/StaleGuard): Global AI Hackathon 2026 (HackCulture), Tavily and Bifrost problem statement.
 
 **Group Leader** · University projects and assignments · *2 years*<br>
 Led student groups on university projects and assignments at Taylor's University, dividing the work and coordinating each group through to submission.
